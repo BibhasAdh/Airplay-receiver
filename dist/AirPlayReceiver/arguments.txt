@@ -1,0 +1,1 @@
+-n PC-Speakers -nh -vs 0
